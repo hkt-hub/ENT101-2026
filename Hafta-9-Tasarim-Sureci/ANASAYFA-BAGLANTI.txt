@@ -1,0 +1,9 @@
+ANA SAYFAYA EKLENECEK KART BAĞLANTISI
+
+Kart başlığı: Hafta 9 – Tasarım Süreci
+Hedef yol (href): Hafta-9-Tasarim-Sureci/
+
+Örnek HTML (kendi ana sayfa kartınızın biçimine uyarlayın):
+<a href="Hafta-9-Tasarim-Sureci/">Hafta 9 – Tasarım Süreci</a>
+
+NOT: Ana sayfadaki mevcut index.html dosyanız paylaşılmadığından, diğer kartları ve stilleri korumak için bu dosyanın yerine yeni bir ana sayfa oluşturulmadı.

@@ -1,0 +1,333 @@
+{
+  "cards": [
+    {
+      "group": "Temel Kavramlar",
+      "term": "Tasarım Süreci (Design Process)",
+      "definition": "Tasarım süreci; bir ihtiyacı veya problemi anlamak, çözüm alternatifleri geliştirmek, bunları belirlenen kriterlere göre değerlendirmek ve uygun çözümü olgunlaştırmak için yürütülen araştırma, yaratıcı düşünme, karar verme ve doğrulama sürecidir."
+    },
+    {
+      "group": "Temel Kavramlar",
+      "term": "Ürün Geliştirme (Product Development)",
+      "definition": "Yeni veya mevcut bir ürünün kullanıcı ihtiyaçları, pazar koşulları ve kurumsal hedefler doğrultusunda geliştirilmesini amaçlayan; araştırma, planlama, tasarım, mühendislik, test ve üretim faaliyetlerini kapsayan stratejik bir iş sürecidir. Yaratıcı bir fikir üretmenin ötesinde, zaman, bütçe, insan kaynağı ve farklı uzmanlıkların koordinasyonunu gerektirir."
+    },
+    {
+      "group": "Temel Kavramlar",
+      "term": "Tasarım Yöntemi (Design Method)",
+      "definition": "Tasarım sürecinde bilgi toplamak, analiz etmek, fikir geliştirmek veya değerlendirmek için kullanılan yöntem. Örnek: gözlem, görüşme, beyin fırtınası."
+    },
+    {
+      "group": "Temel Kavramlar",
+      "term": "Disiplinler Arası İş Birliği (Interdisciplinary Collaboration)",
+      "definition": "Tasarım, mühendislik, üretim, pazarlama ve diğer uzmanlıkların ortak proje hedefleri doğrultusunda birlikte çalışması."
+    },
+    {
+      "group": "Temel Kavramlar",
+      "term": "İterasyon (Iteration)",
+      "definition": "Bir tasarımı test, değerlendirme veya yeni bulgular doğrultusunda yeniden ele alarak geliştirme döngüsü."
+    },
+    {
+      "group": "Temel Kavramlar",
+      "term": "Yeniden Tasarım (Redesign)",
+      "definition": "Var olan bir ürünün, değişen kullanıcı ihtiyaçları, teknolojik olanaklar veya kullanım koşulları doğrultusunda işlev, biçim, yapı ya da kullanım deneyimi açısından yeniden ele alınarak tasarlanması."
+    },
+    {
+      "group": "Temel Kavramlar",
+      "term": "Yeni Ürün Geliştirmenin Ardındaki İtici Güçler",
+      "definition": "• Kullanıcı ihtiyacında değişimler\n• Teknoloji gelişimi\n• Değişen rekabet koşulları ve pazar fırsatları\n• Kurumsal hedefler (marka, yeni kullanıcı segmenti, yeni pazarlar...)"
+    },
+    {
+      "group": "Tasarım Süreci Modelleri",
+      "term": "Çift Elmas Modeli (Double Diamond)",
+      "definition": "Keşfet, Tanımla, Geliştir ve Teslim Et aşamalarıyla problem ve çözüm alanındaki genişleme-daralma hareketini gösteren model."
+    },
+    {
+      "group": "Tasarım Süreci Modelleri",
+      "term": "Çift Elmas Modeli'nde Keşfet (Discover) Etabı",
+      "definition": "Kullanıcıların ihtiyaçlarını, davranışlarını ve problemin ortaya çıktığı koşulları anlamak amacıyla araştırmaların yapıldığı aşamadır. Gözlem, görüşme ve veri toplama yoluyla problem alanı geniş bir bakış açısıyla incelenir."
+    },
+    {
+      "group": "Tasarım Süreci Modelleri",
+      "term": "Çift Elmas Modeli'nde Tanımla (Define) Etabı",
+      "definition": "Araştırma bulgularının analiz edilerek temel ihtiyacın, tasarım probleminin ve projenin odak noktasının netleştirildiği aşamadır. Tasarım hedefleri ve değerlendirme kriterleri belirlenir."
+    },
+    {
+      "group": "Tasarım Süreci Modelleri",
+      "term": "Çift Elmas Modeli'nde Geliştir (Develop) Etabı",
+      "definition": "Tanımlanan probleme yönelik farklı fikirlerin ve konsept alternatiflerinin üretildiği aşamadır. Eskiz, modelleme ve prototipleme gibi yöntemlerle çözüm olasılıkları araştırılır ve geliştirilir."
+    },
+    {
+      "group": "Tasarım Süreci Modelleri",
+      "term": "Çift Elmas Modeli'nde Teslim Et (Deliver) Etabı",
+      "definition": "Geliştirilen çözümlerin test edilip değerlendirildiği ve geri bildirimlerle iyileştirildiği aşamadır. Uygun olmayan alternatifler elenir, seçilen çözüm uygulamaya veya üretime hazır hale getirilir."
+    },
+    {
+      "group": "Problem ve Araştırma",
+      "term": "Proje İş Tanımı (Project Brief)",
+      "definition": "Projenin amaçlarını, kapsamını, gerekliliklerini, kısıtlarını, takvimini ve beklenen çıktılarını açıklayan başlangıç çerçevesi."
+    },
+    {
+      "group": "Problem ve Araştırma",
+      "term": "Kullanıcı Araştırması (User Research)",
+      "definition": "Kullanıcıların davranışlarını, ihtiyaçlarını ve beklentilerini görüşme, gözlem, anket gibi yöntemlerle inceleme."
+    },
+    {
+      "group": "Problem ve Araştırma",
+      "term": "İçgörü (Insight)",
+      "definition": "Araştırma bulgularının yorumlanmasıyla ortaya çıkan, problemi daha derin anlamamızı sağlayan çıkarım."
+    },
+    {
+      "group": "Problem ve Araştırma",
+      "term": "Problem Tanımını Yeniden Çerçeveleme (Reframing)",
+      "definition": "İlk tanımlanan sorunu araştırma bulgularıyla farklı ve daha anlamlı bir açıdan yeniden ele alma."
+    },
+    {
+      "group": "Konsept Geliştirme",
+      "term": "Konsept Geliştirme (Concept Development)",
+      "definition": "Araştırma bulgularından hareketle farklı tasarım yaklaşımlarının üretilmesi ve geliştirilmesi."
+    },
+    {
+      "group": "Konsept Geliştirme",
+      "term": "Konsept Alternatifi (Concept Alternative)",
+      "definition": "Aynı tasarım problemine farklı bir kullanım, işlev, yapı veya çözüm mantığı öneren seçenek."
+    },
+    {
+      "group": "Konsept Geliştirme",
+      "term": "Varyasyon (Variation)",
+      "definition": "Aynı temel konseptin renk, malzeme, oran veya biçimsel ayrıntılar açısından çeşitlendirilmesi."
+    },
+    {
+      "group": "Konsept Geliştirme",
+      "term": "Eskiz (Sketch)",
+      "definition": "Tasarım fikirlerini hızlıca keşfetmek, geliştirmek ve başkalarına aktarmak için kullanılan görsel düşünme aracı."
+    },
+    {
+      "group": "Karar Verme ve Değerlendirme",
+      "term": "Tasarım Kriterleri (Design Criteria)",
+      "definition": "Konsept alternatiflerini değerlendirmek ve tasarım kararlarını yönlendirmek için kullanılan ölçütlerdir. Proje briefindeki amaç ve gereklilikler doğrultusunda, Çift Elmas Modeli’nin Tanımla (Define) aşamasında araştırma bulgularıyla netleştirilir. Örnek: ergonomi, kullanım kolaylığı, dayanıklılık, maliyet ve sürdürülebilirlik."
+    },
+    {
+      "group": "Karar Verme ve Değerlendirme",
+      "term": "Tasarım Kısıtları (Design Constraints)",
+      "definition": "Tasarımın uyması gereken sınırlar ve zorunlu koşullar. Örnek: bütçe, teknik kapasite, güvenlik standartları."
+    },
+    {
+      "group": "Karar Verme ve Değerlendirme",
+      "term": "Karar Matrisi (Decision Matrix)",
+      "definition": "Alternatifleri belirlenen kriterlere göre sistematik biçimde karşılaştırmaya yarayan değerlendirme aracı."
+    },
+    {
+      "group": "Karar Verme ve Değerlendirme",
+      "term": "Değer Önerisi (Value Proposition)",
+      "definition": "Bir ürünün kullanıcıya hangi anlamlı faydayı ve farklılığı sunduğunu açıklayan öneri."
+    },
+    {
+      "group": "Prototip, Test ve Üretim",
+      "term": "Model (Model)",
+      "definition": "Bir tasarım fikrinin biçim, oran, görünüş veya belirli özelliklerini incelemek için oluşturulan fiziksel ya da dijital temsil."
+    },
+    {
+      "group": "Prototip, Test ve Üretim",
+      "term": "Prototip (Prototype)",
+      "definition": "Bir tasarımın özelliklerini, işleyişini veya kullanımını sınamak amacıyla geliştirilen deneme örneği."
+    },
+    {
+      "group": "Prototip, Test ve Üretim",
+      "term": "Kullanıcı Testi (User Testing)",
+      "definition": "Bir tasarımın hedef kullanıcılarla denenerek kullanım sorunlarının ve iyileştirme fırsatlarının belirlenmesi."
+    },
+    {
+      "group": "Prototip, Test ve Üretim",
+      "term": "Tasarımı Doğrulama (Design Verification)",
+      "definition": "Geliştirilen tasarımın, önceden belirlenen teknik ve işlevsel gereklilikleri karşılayıp karşılamadığının test ve değerlendirmelerle kontrol edilmesi."
+    },
+    {
+      "group": "Prototip, Test ve Üretim",
+      "term": "Üretime Hazırlık (Production Preparation)",
+      "definition": "Seçilen tasarımın teknik detaylarının, malzemelerinin, üretim araçlarının ve süreçlerinin netleştirilmesi."
+    }
+  ],
+  "matching": [
+    [
+      0,
+      "Araştırma, yaratıcı düşünme, karar verme ve doğrulamayı birleştiren süreç"
+    ],
+    [
+      2,
+      "Belirli bir faaliyet için kullanılan araştırma veya fikir geliştirme tekniği"
+    ],
+    [
+      4,
+      "Yeni bulgulara göre tasarımı tekrar ele alıp iyileştirme"
+    ],
+    [
+      5,
+      "Var olan ürünü yeni ihtiyaçlara göre yeniden ele alma"
+    ],
+    [
+      7,
+      "Problemi ve çözümü genişletip daraltan dört aşamalı model"
+    ],
+    [
+      12,
+      "Projenin hedef, kapsam, kısıt ve çıktı çerçevesi"
+    ],
+    [
+      14,
+      "Araştırma bulgularından elde edilen anlamlı çıkarım"
+    ],
+    [
+      17,
+      "Farklı bir işlev, yapı veya kullanım mantığı öneren seçenek"
+    ],
+    [
+      18,
+      "Aynı konseptin biçim veya renk bakımından çeşitlendirilmesi"
+    ],
+    [
+      20,
+      "Konseptleri briefle bağlantılı ölçütlere göre değerlendirme"
+    ],
+    [
+      22,
+      "Alternatifleri ölçütlere göre karşılaştırma aracı"
+    ],
+    [
+      25,
+      "Denemek ve sınamak için geliştirilen ürün örneği"
+    ]
+  ],
+  "quiz": [
+    {
+      "question": "Tasarım süreci ile tasarım yöntemi arasındaki temel fark nedir?",
+      "options": [
+        "Süreç genel faaliyetleri, yöntem bu faaliyetlerde kullanılan araç ve teknikleri ifade eder.",
+        "Yöntem yalnızca üretimde kullanılır.",
+        "Süreç sadece eskiz çizimidir.",
+        "Aynı anlama gelirler."
+      ],
+      "answer": 0,
+      "explanation": "Örneğin araştırma bir faaliyet, görüşme ise bu faaliyette kullanılan yöntemdir."
+    },
+    {
+      "question": "Çift Elmas Modeli hangi dört aşamadan oluşur?",
+      "options": [
+        "Planla – Üret – Sat – Dağıt",
+        "Keşfet – Tanımla – Geliştir – Teslim Et",
+        "Eskiz – Model – Prototip – Satış",
+        "Analiz – Sentez – Simülasyon – Üretim"
+      ],
+      "answer": 1,
+      "explanation": "Çift Elmas, problemi anlama ve çözümü geliştirme alanındaki açılma ve daralmayı gösterir."
+    },
+    {
+      "question": "Çift Elmas Modeli’nde kullanıcıyı gözlemleme ve görüşme yapma en çok hangi etapla ilişkilidir?",
+      "options": [
+        "Keşfet",
+        "Tanımla",
+        "Teslim Et",
+        "Üretime Hazırlık"
+      ],
+      "answer": 0,
+      "explanation": "Keşfet etabında problemi varsaymak yerine kullanıcıları ve bağlamı araştırırız."
+    },
+    {
+      "question": "Araştırma bulgularıyla problemi ve değerlendirme kriterlerini netleştirme hangi etabın özelliğidir?",
+      "options": [
+        "Geliştir",
+        "Teslim Et",
+        "Tanımla",
+        "Üretime Hazırlık"
+      ],
+      "answer": 2,
+      "explanation": "Tanımla aşaması araştırma bulgularını odaklanmış bir problem tanımına dönüştürür."
+    },
+    {
+      "question": "Tanımlanan probleme yönelik çok sayıda farklı çözüm yaklaşımı hangi etapta geliştirilir?",
+      "options": [
+        "Tanımla",
+        "Geliştir",
+        "Keşfet",
+        "Üretime Hazırlık"
+      ],
+      "answer": 1,
+      "explanation": "Geliştir, farklı konsept alternatiflerinin üretilip somutlaştırıldığı etaptır."
+    },
+    {
+      "question": "Çözümlerin test edilmesi, elenmesi ve iyileştirilmesi hangi etabın odağındadır?",
+      "options": [
+        "Keşfet",
+        "Tanımla",
+        "Geliştir",
+        "Teslim Et"
+      ],
+      "answer": 3,
+      "explanation": "Teslim Et aşaması seçilen çözümü test ve iyileştirmeyle olgunlaştırır."
+    },
+    {
+      "question": "Aşağıdakilerden hangisi yeni ürün geliştirmenin itici güçlerinden biri olabilir?",
+      "options": [
+        "Yalnızca tasarımcının sevdiği renk",
+        "Değişen kullanıcı ihtiyaçları",
+        "Eskiz sayısının çokluğu",
+        "Prototipin fotojenik olması"
+      ],
+      "answer": 1,
+      "explanation": "Kullanıcı ihtiyacı, teknoloji, pazar ve kurumsal hedefler yeni ürün geliştirmeyi tetikleyebilir."
+    },
+    {
+      "question": "Aynı sırt çantasının üç farklı renkte sunulması neyi gösterir?",
+      "options": [
+        "Üç farklı konsept",
+        "Üç ayrı brief",
+        "Aynı konseptin varyasyonları",
+        "Üç farklı üretim stratejisi"
+      ],
+      "answer": 2,
+      "explanation": "Yalnızca renk değişikliği, farklı bir çözüm mantığı sunmadığı için konsept alternatifi değildir."
+    },
+    {
+      "question": "Embrace bebek ısıtıcısı örneğindeki gibi yeni bilgiler ilk briefi sorgulatıyorsa ne yapılmalıdır?",
+      "options": [
+        "Problem yeniden çerçevelenebilir.",
+        "İlk brief kesinlikle değiştirilmemelidir.",
+        "Sadece görsel kimlik değiştirilir.",
+        "Araştırma sonuçları görmezden gelinir."
+      ],
+      "answer": 0,
+      "explanation": "Problem tanımını yeniden çerçevelemek, gerçek ihtiyaca daha uygun çözümler bulmayı sağlayabilir."
+    },
+    {
+      "question": "Bir konseptin seçiminde hangi gerekçe en güçlüdür?",
+      "options": [
+        "En parlak görsel sunuma sahip olması",
+        "Tasarımcının ilk düşündüğü alternatif olması",
+        "En fazla eskizinin yapılmış olması",
+        "Briefteki hedefler ve tasarım kriterlerini daha iyi karşılaması"
+      ],
+      "answer": 3,
+      "explanation": "Karar, kişisel beğeni yerine brief ve ölçütlerle gerekçelendirilmelidir."
+    },
+    {
+      "question": "Juicero örneğinin vurguladığı tasarım dersi nedir?",
+      "options": [
+        "Yüksek teknoloji mutlaka kullanıcı değeri yaratır.",
+        "Teknik olarak çalışan bir ürünün gerçek kullanıcı değeri de sorgulanmalıdır.",
+        "Her başarılı prototip ticarileşir.",
+        "Üretilebilirlik tek karar kriteridir."
+      ],
+      "answer": 1,
+      "explanation": "Teknik gelişmişlik, kullanıcı için anlamlı bir fayda sunulduğunu tek başına kanıtlamaz."
+    },
+    {
+      "question": "Bir prototip testinde önemli bir kullanım sorunu görülürse ne yapılmalıdır?",
+      "options": [
+        "Sorun yokmuş gibi üretime geçilir.",
+        "Yalnızca reklam değiştirilir.",
+        "Gerekli kararlar yeniden değerlendirilir ve tasarım iyileştirilir.",
+        "Süreçte geri dönüş yasaktır."
+      ],
+      "answer": 2,
+      "explanation": "Testler ve iterasyonlar, tasarım kararlarını kanıtlarla geliştirmeye yarar."
+    }
+  ]
+}
