@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#176b7a"><meta name="description" content="ENT101 Hafta 12 Tasarım ve Etik: öğren, eşleştir ve kendini dene"><title>ENT101 · Hafta 12 · Tasarım ve Etik</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png"><link rel="apple-touch-icon" href="./icon-192.png">
+<style>
+:root{--bg:#f5f6f7;--paper:#fff;--ink:#25313d;--muted:#627586;--teal:#176b7a;--teal2:#d9f0ed;--orange:#e99b76;--line:#dde5e9;--good:#2f8163;--bad:#b04b48}*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,"Avenir Next",Avenir,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);line-height:1.5}a{color:inherit}button,select{font:inherit}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--orange);outline-offset:3px}.wrap{max-width:1140px;margin:auto;padding:28px 22px 65px}header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 0 28px;flex-wrap:wrap}.brand{font-weight:800;text-decoration:none;font-size:14px}h1{font-size:clamp(32px,5vw,54px);letter-spacing:-.04em;line-height:1.08;margin:5px 0 12px;font-weight:650}.lead{max-width:750px;color:var(--muted);font-size:16px;margin:0 0 24px}.lead b{color:var(--ink)}.hero{border-radius:24px;background:var(--paper);padding:35px 38px;margin-bottom:20px;border:1px solid var(--line);position:relative;overflow:hidden}.hero:after{content:'';position:absolute;right:-60px;top:-80px;width:265px;height:265px;border:55px solid #e5f2f0;border-radius:50%;opacity:.7;pointer-events:none}.hero>*{position:relative;z-index:1}.pill{display:inline-block;padding:5px 12px;border-radius:20px;background:#fbe9df;color:#9b5633;font-size:12px;font-weight:750}.modes{display:flex;gap:10px;flex-wrap:wrap;margin:25px 0}.tab{border:1px solid var(--line);padding:13px 20px;background:white;border-radius:14px;font-weight:700;cursor:pointer;color:var(--ink);font-size:15px}.tab.active{background:var(--teal);color:white;border-color:var(--teal)}.panel[hidden],button[hidden]{display:none!important}.row{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin:0 0 17px}h2{font-size:23px;margin:0;letter-spacing:-.02em}.sub{font-size:13px;color:var(--muted)}select{border:1px solid var(--line);background:white;padding:10px 12px;border-radius:10px;max-width:100%}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.flash{min-height:175px;border:1px solid var(--line);background:white;border-radius:17px;padding:20px;text-align:left;cursor:pointer;transition:.15s;display:flex;flex-direction:column;justify-content:space-between;gap:12px;color:var(--ink)}.flash:hover,.matchbtn:hover{border-color:var(--teal)}.flash .name{font-size:17px;font-weight:750}.flash .desc{font-size:14px;color:var(--muted);display:none}.flash.flipped{background:#f0f8f6;border-color:#c4e4dc}.flash.flipped .desc{display:block}.flash .hint{font-size:12px;color:#527676}.tag{font-size:11px;font-weight:700;color:var(--teal);letter-spacing:.035em}.game{background:white;border:1px solid var(--line);border-radius:20px;padding:25px}.status{color:var(--muted);font-size:14px;margin:9px 0 18px}.matcharea{display:grid;grid-template-columns:1fr 1fr;gap:17px}.matchcol{display:flex;flex-direction:column;gap:10px;min-width:0}.matchbtn{min-height:78px;text-align:left;background:#f9fbfc;border:1px solid var(--line);border-radius:12px;padding:13px;font-size:14px;cursor:pointer;overflow-wrap:anywhere;color:var(--ink)}.matchbtn.selected{border:2px solid var(--teal);background:#eaf7f5}.matchbtn.matched{opacity:.55;cursor:default;background:#e7f4ee;border-color:#b1dcc8}.matchbtn.wrong{border-color:var(--bad);background:#fff1ef}.quizcard{max-width:760px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}.question{font-size:22px;font-weight:750;margin:12px 0 20px}.options{display:grid;gap:10px}.option{border:1px solid var(--line);border-radius:13px;text-align:left;background:#f9fbfc;padding:14px 16px;cursor:pointer;color:var(--ink)}.option.correct{background:#e3f4e9;border-color:#6ab58d}.option.incorrect{background:#feeae7;border-color:#d58b85}.option:disabled{cursor:default}.primary{background:var(--teal);color:white;border:0;border-radius:12px;padding:13px 20px;font-weight:700;cursor:pointer}.secondary{background:#fff;color:var(--teal);border:1px solid #b3d0d0;border-radius:12px;padding:10px 15px;font-weight:700;cursor:pointer}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.feedback{min-height:25px;font-size:14px;color:var(--muted);margin-top:12px}.foot{font-size:12px;color:var(--muted);margin-top:40px;border-top:1px solid var(--line);padding-top:20px}.ref{font-size:12px;color:var(--muted);margin-top:15px}.navlink{text-decoration:none;color:var(--teal);font-weight:700}.progress{width:100%;background:#edf0f1;height:8px;border-radius:30px;overflow:hidden;margin:16px 0}.bar{height:100%;background:var(--teal);width:0;transition:.2s}@media(max-width:850px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:570px){.wrap{padding:15px 14px 40px}.hero{padding:27px 20px}.hero:after{opacity:.25}.cards{grid-template-columns:1fr}.matcharea{gap:9px}.matchbtn{font-size:12px;padding:10px;min-height:95px}.game{padding:15px}.question{font-size:19px}.quizcard{padding:18px}.tab{padding:10px 12px;font-size:13px}.row>div{min-width:0}select{width:100%}}
+</style></head><body><main class="wrap"><header><a class="brand" href="../index.html">ENT101 · Tasarım Terminolojisi</a><a class="navlink" href="../index.html">← Haftalara dön</a></header><div class="hero"><span class="pill">HAFTA 12 · ETKİLEŞİMLİ DERS MATERYALİ</span><h1>Tasarım ve Etik</h1><p class="lead"><b>Öğren, eşleştir, kendini dene.</b> Tasarım etiği, ürün güvenliği, risk değerlendirmesi ve mesleki sorumluluğa ilişkin temel kavramları pekiştir.</p><div class="sub">18 kavram · 3 çalışma modu · Bireysel tekrar için</div></div>
+<nav class="modes" aria-label="Çalışma modları"><button class="tab active" data-panel="learn" aria-pressed="true">01 · Öğren</button><button class="tab" data-panel="match" aria-pressed="false">02 · Eşleştir</button><button class="tab" data-panel="quiz" aria-pressed="false">03 · Kendini Dene</button></nav>
+<section id="learn" class="panel"><div class="row"><div><h2>Kavram kartları</h2><div class="sub">Kartlara dokunarak açıklamalarını aç.</div></div><div><select id="topic" aria-label="Konu filtrele"></select> <span id="termCount" class="sub" aria-live="polite"></span></div></div><div id="termGrid" class="cards"></div></section>
+<section id="match" class="panel" hidden><div class="row"><div><h2>Kavramı tanımıyla eşleştir</h2><div class="sub">Her turda rastgele 6 kavram.</div></div><button class="secondary" id="newMatch">Yeni tur ↻</button></div><div class="game"><div class="status" id="matchStatus" role="status"></div><div class="matcharea"><div class="matchcol" id="leftMatch"></div><div class="matchcol" id="rightMatch"></div></div></div></section>
+<section id="quiz" class="panel" hidden><div class="row"><div><h2>Kendini dene</h2><div class="sub">12 soruluk çoktan seçmeli mini test, notlandırma amaçlı değildir.</div></div><button class="secondary" id="restartQuiz">Testi yeniden başlat ↻</button></div><div class="quizcard"><div class="sub" id="quizMeta" role="status"></div><div class="progress" aria-hidden="true"><div class="bar" id="quizProgress"></div></div><div class="question" id="quizQ"></div><div class="options" id="quizOpts"></div><div class="feedback" id="quizFeedback" role="status"></div><div class="actions"><button class="primary" id="nextQuiz" hidden>Sonraki soru →</button></div></div></section>
+<div class="foot">ENT101 · Endüstriyel Tasarıma Giriş ve Etik · Hafta 12 “Tasarım ve Etik”<p>Bu uygulama ders sunumundaki terminolojiyi pekiştirmeye yöneliktir. Çalışma soruları ders notu yerine geçmez.</p><div class="ref">Temel kuramsal çerçeve: Hafta 12 ders sunumu ve paylaşılan kaynakça.</div></div></main>
+<script>
+const terms=[
+  {
+    "term": "Tasarımda etik müdahale (Ethical Intervention in Design)",
+    "definition": "Tasarım sürecinde etik açıdan sakıncalı görülen kararların sorgulanması, değiştirilmesi veya engellenmesi.",
+    "group": "Etik tasarım ve sorumluluk"
+  },
+  {
+    "term": "Tasarımda şeffaflık (Transparency in Design)",
+    "definition": "Ürünün özelliklerinin, çalışma biçiminin ve kullanıcı üzerindeki etkilerinin açıkça anlaşılabilir olması.",
+    "group": "Etik tasarım ve sorumluluk"
+  },
+  {
+    "term": "Kullanıcı özerkliği (User Autonomy)",
+    "definition": "Kullanıcının baskı veya manipülasyon olmaksızın bilinçli ve bağımsız karar verebilmesi.",
+    "group": "Etik tasarım ve sorumluluk"
+  },
+  {
+    "term": "Etik ihtiyaçlar hiyerarşisi (Ethical Hierarchy of Needs)",
+    "definition": "İnsan haklarını temel alan, insan emeğine ve insan deneyimine saygıyı bunun üzerine kuran etik tasarım modeli.",
+    "group": "Etik tasarım ve sorumluluk"
+  },
+  {
+    "term": "Ürün güvenliği (Product Safety)",
+    "definition": "Bir ürünün öngörülebilir kullanım koşullarında kabul edilemez zarar riskleri oluşturmaması.",
+    "group": "Ürün güvenliği ve risk"
+  },
+  {
+    "term": "Tasarım sürecinde risk değerlendirmesi (Risk Assessment in Design)",
+    "definition": "Tasarım kararlarından kaynaklanabilecek olası tehlikelerin, gerçekleşme ihtimallerinin ve sonuçlarının sistematik olarak değerlendirilmesi.",
+    "group": "Ürün güvenliği ve risk"
+  },
+  {
+    "term": "Ürün geri çağırma (Product Recall)",
+    "definition": "Güvenlik veya uygunluk sorunları nedeniyle piyasaya sunulmuş bir ürünün geri alınması veya düzeltilmesi süreci.",
+    "group": "Ürün güvenliği ve risk"
+  },
+  {
+    "term": "İşlevsel ambalaj boşluğu (Functional Slack-Fill)",
+    "definition": "Ürünün korunması, taşınması veya kullanımı gibi işlevsel gerekçelerle ambalajda bırakılan boş hacim.",
+    "group": "Ürün ve tüketim etiği"
+  },
+  {
+    "term": "Onarılabilirlik (Repairability)",
+    "definition": "Bir ürünün arızalanan veya yıpranan parçalarının onarılabilme ve değiştirilebilme düzeyi.",
+    "group": "Ürün ve tüketim etiği"
+  },
+  {
+    "term": "Yeşil aklama (Greenwashing)",
+    "definition": "Bir ürünün veya kuruluşun çevresel performansının yanıltıcı biçimde olduğundan daha olumlu gösterilmesi.",
+    "group": "Ürün ve tüketim etiği"
+  },
+  {
+    "term": "Tasarım aktivizmi (Design Activism)",
+    "definition": "Tasarımın toplumsal, politik veya çevresel değişimi desteklemek amacıyla kullanılması.",
+    "group": "Etik tasarım ve sorumluluk"
+  },
+  {
+    "term": "Bağlamsal etik (Contextual Ethics)",
+    "definition": "Etik kararların içinde bulunulan toplumsal, kültürel, ekonomik ve çevresel koşullar dikkate alınarak değerlendirilmesi.",
+    "group": "Etik tasarım ve sorumluluk"
+  },
+  {
+    "term": "Mesleki etik (Professional Ethics)",
+    "definition": "Bir mesleğin uygulanmasında gözetilmesi gereken değerler, sorumluluklar ve davranış ilkeleri.",
+    "group": "Meslek etiği"
+  },
+  {
+    "term": "Mesleki etik kurallar (Code of Ethics)",
+    "definition": "Bir meslekte kabul edilen etik davranış standartlarını belirleyen yazılı kurallar bütünü.",
+    "group": "Meslek etiği"
+  },
+  {
+    "term": "Hesap verebilirlik (Accountability)",
+    "definition": "Kişi ve kuruluşların kararlarını açıklama ve sonuçlarına ilişkin sorumluluk üstlenme yükümlülüğü.",
+    "group": "Meslek etiği"
+  },
+  {
+    "term": "Mesleki kötü uygulama (Malpractice)",
+    "definition": "Mesleki standartlara aykırı, hatalı veya ihmalkâr uygulama.",
+    "group": "Meslek etiği"
+  },
+  {
+    "term": "Tasarımcının sorumluluğu (Designer's Responsibility)",
+    "definition": "Mevcut koşulları ve kısıtları gözeterek etik açıdan doğru kararlar almak ve bu kararları gerekçelendirebilmek; bir şeyi doğru tasarlamanın yanı sıra doğru şeyi tasarlamayı da önemsemek; tasarımın olası etkilerini, yanlış kullanım biçimlerini ve risklerini süreç içerisinde öngörmek ve ortaya çıkan sorunlar karşısında sorumluluk üstlenmek.",
+    "group": "Etik tasarım ve sorumluluk"
+  },
+  {
+    "term": "Etik tasarımın temel ilkeleri (Principles of Ethical Design)",
+    "definition": "Kullanılabilirlik; erişilebilirlik ve kapsayıcılık; gizlilik; şeffaflık ve hesap verebilirlik; kullanıcı katılımı; sürdürülebilirlik; güvenlik ve zarar vermeme.",
+    "group": "Etik tasarım ve sorumluluk"
+  }
+];
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+function shuffle(a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
+$$('.tab').forEach(btn=>btn.onclick=()=>{$$('.tab').forEach(x=>{x.classList.toggle('active',x===btn);x.setAttribute('aria-pressed',String(x===btn))});$$('.panel').forEach(p=>p.hidden=p.id!==btn.dataset.panel)});
+function renderLearn(){const filter=$('#topic').value;const arr=terms.filter(x=>filter==='Tümü'||x.group===filter);$('#termGrid').replaceChildren();for(const x of arr){const el=document.createElement('button');el.type='button';el.className='flash';el.setAttribute('aria-expanded','false');for(const [cls,txt] of [['tag',x.group],['name',x.term],['desc',x.definition],['hint','Tanımı görmek / gizlemek için dokun']]){const div=document.createElement('div');div.className=cls;div.textContent=txt;el.append(div)}el.onclick=()=>el.setAttribute('aria-expanded',String(el.classList.toggle('flipped')));$('#termGrid').append(el)}$('#termCount').textContent=`${arr.length} kavram`}
+for(const group of ['Tümü',...new Set(terms.map(t=>t.group))]){const opt=document.createElement('option');opt.value=group;opt.textContent=group;$('#topic').append(opt)}$('#topic').onchange=renderLearn;renderLearn();
+let pairSet=[],leftPick=null,rightPick=null,done=new Set(),round=0,locked=false;
+function freshRound(){round++;pairSet=shuffle(terms).slice(0,6).map((x,i)=>({...x,id:round*10+i}));done=new Set();leftPick=null;rightPick=null;locked=false;$('#leftMatch').replaceChildren();$('#rightMatch').replaceChildren();const make=(x,side)=>{const b=document.createElement('button');b.type='button';b.className='matchbtn';b.dataset.id=x.id;b.textContent=side==='left'?x.term:x.definition;b.onclick=()=>choose(side,b,x.id);return b};pairSet.forEach(x=>$('#leftMatch').append(make(x,'left')));shuffle(pairSet).forEach(x=>$('#rightMatch').append(make(x,'right')));$('#matchStatus').textContent='0 / 6 eşleşme · Solda kavramı, sağda tanımı seç.'}
+function choose(side,b,id){if(locked||done.has(id))return;const previous=side==='left'?leftPick:rightPick;if(previous)previous.b.classList.remove('selected');b.classList.add('selected');if(side==='left')leftPick={b,id};else rightPick={b,id};if(!leftPick||!rightPick)return;const l=leftPick,r=rightPick;leftPick=null;rightPick=null;if(l.id===r.id){done.add(id);for(const a of [l.b,r.b]){a.className='matchbtn matched';a.disabled=true}$('#matchStatus').textContent=`${done.size} / 6 doğru eşleşme`+(done.size===6?' · Harika, tur tamamlandı!':'')}else{locked=true;const current=round;for(const a of [l.b,r.b])a.classList.add('wrong');$('#matchStatus').textContent=`${done.size} / 6 doğru eşleşme · Tekrar dene.`;setTimeout(()=>{if(current!==round)return;for(const a of [l.b,r.b])a.classList.remove('selected','wrong');locked=false},650)}}
+$('#newMatch').onclick=freshRound;freshRound();
+let score=0,qi=0,questions=[],answered=false;
+function newQuiz(){questions=shuffle(terms).slice(0,12).map(t=>({answer:t,wrong:shuffle(terms.filter(x=>x.term!==t.term)).slice(0,3)}));qi=0;score=0;drawQuiz()}
+function drawQuiz(){answered=false;const q=questions[qi];$('#quizMeta').textContent=`Soru ${qi+1} / ${questions.length} · Puan ${score}`;$('#quizQ').textContent=q.answer.definition;$('#quizOpts').replaceChildren();for(const x of shuffle([q.answer,...q.wrong])){const b=document.createElement('button');b.type='button';b.className='option';b.textContent=x.term;b.onclick=()=>{if(answered)return;answered=true;if(x.term===q.answer.term){score++;b.classList.add('correct');$('#quizFeedback').textContent='Doğru!'}else{b.classList.add('incorrect');$$('.option').find(a=>a.textContent===q.answer.term).classList.add('correct');$('#quizFeedback').textContent='Doğru yanıt: '+q.answer.term}$$('.option').forEach(a=>a.disabled=true);$('#nextQuiz').hidden=false;$('#quizMeta').textContent=`Soru ${qi+1} / ${questions.length} · Puan ${score}`;$('#quizProgress').style.width=((qi+1)/questions.length*100)+'%'};$('#quizOpts').append(b)}$('#quizFeedback').textContent='Tanıma uyan kavramı seç.';$('#nextQuiz').hidden=true;$('#quizProgress').style.width=(qi/questions.length*100)+'%'}
+$('#nextQuiz').onclick=()=>{if(!answered)return;qi++;if(qi>=questions.length){$('#quizMeta').textContent='Test tamamlandı';$('#quizQ').textContent=`Sonuç: ${score} / ${questions.length} doğru`;$('#quizOpts').replaceChildren();$('#quizFeedback').textContent='Kavramları yeniden pekiştirmek için testi tekrar başlatabilirsin.';$('#nextQuiz').hidden=true;$('#quizProgress').style.width='100%'}else drawQuiz()};$('#restartQuiz').onclick=newQuiz;newQuiz();
+if('serviceWorker'in navigator && location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script></body></html>
